@@ -1,3 +1,11 @@
+> [!WARNING]
+> **This project is not actively maintained.**
+> No new features, bug fixes or security updates are planned.
+> The software is provided as-is. Use at your own risk.
+>
+> **Dieses Projekt wird nicht aktiv gepflegt.**
+> Es sind keine neuen Funktionen, Fehlerbehebungen oder Sicherheitsupdates geplant.
+> Die Software wird ohne Gewähr bereitgestellt. Die Nutzung erfolgt auf eigenes Risiko.
 # Nostr OER Finder - Proxy and Plugin
 
 <p align="center">
